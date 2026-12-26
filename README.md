@@ -23,6 +23,8 @@ I'm an MCA Cybersecurity student at Chanakya University, Bengaluru, with a BCA b
 | Project | What it does | Built with |
 | --- | --- | --- |
 | 🎣 **[InboxVerdict](https://github.com/vighs08/AI-Phishing-Triage-Bot)** | Turns a reported `.eml` into a one-page incident report: indicators, reputation checks, MITRE ATT&CK mapping and a verdict with its reasoning. The AI can raise a verdict but never overrule strong evidence. | Python · Streamlit · Anthropic API · VirusTotal |
+| 🔐 **[Secure Cloud Storage](https://github.com/vighs08/secure-cloud-storage)** | Encrypt files locally or on AWS S3, share them with expiring links and see how the app detects tampering. | Python · Flask · AES-GCM · AWS S3 |
+| 📦 **[SSCA-Defender](https://github.com/vighs08/Software-Supply-Chain-Attack)** | Review dependency scans, artifact checks and anomaly alerts in a local dashboard for software supply chain security. | Python · Flask · CI/CD |
 | 🔎 **[RAG Vulnerability Assessment](https://github.com/vighs08/RAG-system)** | Checks code and configurations against NIST, MITRE ATT&CK and OWASP guidance, returning JSON reports with CVSS scores and page-level citations. | Python · LangChain · ChromaDB · Flask |
 | 📡 **[IoT Cybercrime Detection](https://github.com/vighs08/machinelearning_project)** | Classifies IoT network traffic into attack types on the RT-IoT2022 dataset with KNN, about 99% test accuracy. Written up as an IEEE-format paper. | Python · scikit-learn |
 | 🏫 **University Portal** ([backend](https://github.com/vighs08/djangoproject) · [frontend](https://github.com/vighs08/reactprojects)) | REST APIs for courses, inquiries, hostel and transport, with a React frontend. | Django REST Framework · PostgreSQL · React |
