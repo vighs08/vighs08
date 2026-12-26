@@ -31,6 +31,19 @@ I'm an MCA Cybersecurity student at Chanakya University, Bengaluru, with a BCA b
 | 🛂 **[Guard Duty Roster](https://github.com/vighs08/Tkinterproject-)** | Desktop app for scheduling security guards, tracking attendance and spotting understaffed posts. Tested with unittest. | Python · Tkinter · SQLite |
 | 🐳 **[Docker Web Scraper](https://github.com/vighs08/Docker-Web-Scraper)** | Multi-stage Docker build: headless Chromium scrapes a page, then a Flask service serves the result as JSON. | Docker · Node.js · Puppeteer · Flask |
 
+## More projects by topic
+
+| Topic | Repositories |
+| --- | --- |
+| Browser automation | [Selenium examples](https://github.com/vighs08/selenium_practicals) · [End-to-end shopping tests](https://github.com/vighs08/PythonProject) |
+| Java testing | [Calculator tests with JUnit](https://github.com/vighs08/assignmentrepository) |
+| Python & React | [Django member API](https://github.com/vighs08/djangolearning) · [React state and props](https://github.com/vighs08/Reactstarting) |
+| PHP & MySQL | [RentifyX rental marketplace](https://github.com/vighs08/finalyearproject) · [Online store](https://github.com/vighs08/ecommercewebsitephp) · [Store with product uploads](https://github.com/vighs08/project2) |
+| Laravel | [Starter app](https://github.com/vighs08/laravelproject) · [Student form routing](https://github.com/vighs08/laravelproject1) · [Student record submission](https://github.com/vighs08/laravelproject2) |
+| Cloud deployment | [GitHub Actions for Amazon ECS](https://github.com/vighs08/javaassignmnet) |
+| Visual guides | [Classes and objects](https://github.com/vighs08/basichtml) · [Five sorting algorithms](https://github.com/vighs08/basichtml2) |
+| Static websites | [SEO blog](https://github.com/vighs08/ownproject) · [Portfolio source](https://github.com/vighs08/vighs08.github.io) |
+
 ## Tech stack
 
 **Security**
